@@ -1,0 +1,5 @@
+eclipse.preferences.version=1
+# JDK ext 目录库（如 jre/lib/ext/nashorn.jar）被 JDT 视为非 API，
+# 引用 jdk.nashorn.* 会被标成 Access restriction；javac/mvn 无此策略。
+org.eclipse.jdt.core.compiler.problem.forbiddenReference=ignore
+org.eclipse.jdt.core.compiler.problem.discouragedReference=ignore
