@@ -1,6 +1,7 @@
 #!/bin/bash
 
-npx skills add http://git.dev.sh.ctripcorp.com/framework/monitor-team-skills.git -g -y
-npx skills add git@git.dev.sh.ctripcorp.com:yy_gong/personal-skills.git -g -y
-npx skills add microsoft/playwright-cli -g -y --skill playwright-cli
+npx skills add git@git.dev.sh.ctripcorp.com:framework/monitor-team-skills.git -g -y -a universal
+npx skills add git@git.dev.sh.ctripcorp.com:yy_gong/personal-skills.git -g -y -a universal
+npx skills add microsoft/playwright-cli -g -y -a universal --skill playwright-cli
+npx skills add larksuite/cli -g -y -a universal
 glab skills install --global --force
