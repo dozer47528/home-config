@@ -1,7 +1,7 @@
 [tools]
 go = "latest"
 java = "21"
-maven = "latest"
+maven = "3.8"
 node = "lts"
 rust = "stable"
 tomcat = "9"
